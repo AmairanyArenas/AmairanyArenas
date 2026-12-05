@@ -54,5 +54,6 @@ Quinto semestre
 
 **Área de especialización:** Planeación y Análisis Financiero.
 
+---
 
 *Portafolio académico y profesional | Actuaría y Ciencia de Datos*
