@@ -16,44 +16,48 @@ Actualmente, mi interés profesional se centra en el área de **Planeación y An
 
 Me interesa aplicar herramientas cuantitativas y computacionales al análisis de información financiera, la elaboración de presupuestos, las proyecciones económicas y la evaluación de inversiones.
 
-## Objetivo profesional
+---
 
-Desarrollarme profesionalmente en el ámbito de la planeación financiera y el análisis de riesgos, utilizando conocimientos actuariales, matemáticos y estadísticos para analizar información, evaluar escenarios y contribuir a la toma de decisiones financieras.
+## Herramientas y tecnologías
 
-## Herramientas y conocimientos
+Microsoft Excel: análisis financiero, modelos presupuestarios y proyecciones.
 
-- **Microsoft Excel:** organización, análisis y procesamiento de información.
-- **Python:** programación y análisis de datos.
-- **Estadística:** análisis e interpretación de información.
-- **Matemáticas financieras:** fundamentos para el análisis de operaciones financieras.
-- **Análisis cuantitativo:** aplicación de métodos matemáticos para la solución de problemas.
+Python: procesamiento y análisis de datos.
 
-## Portafolio de proyectos
+Google Colab: desarrollo y ejecución de notebooks.
 
-Este portafolio reúne tres proyectos enfocados en el área de Planeación y Análisis Financiero.
+Pandas y NumPy: organización y procesamiento de información.
 
-### 01. Diagnóstico y evaluación de la situación financiera de una empresa
-Análisis de estados financieros mediante indicadores y razones financieras para evaluar la liquidez, solvencia y rentabilidad de una empresa.
+Matplotlib: visualización de datos.
 
-### 02. Elaboración de presupuestos y proyecciones financieras
-Desarrollo de un presupuesto maestro y proyección de flujos de efectivo para analizar escenarios y anticipar necesidades financieras.
-
-### 03. Evaluación financiera de proyectos de inversión
-Aplicación de indicadores como el Valor Actual Neto (VAN), la Tasa Interna de Retorno (TIR) y el periodo de recuperación para evaluar alternativas de inversión.
-
-*Los tres proyectos se encuentran en etapa de desarrollo y serán documentados en repositorios independientes.*
-
-## Formación académica
-
-**Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)**
-
-Licenciatura en Actuaría y Ciencia de Datos  
-Quinto semestre
-
-**Carrera terminal:** Administración Financiera y de Riesgos.
-
-**Área de especialización:** Planeación y Análisis Financiero.
+GitHub: documentación y control de proyectos.
 
 ---
 
-*Portafolio académico y profesional | Actuaría y Ciencia de Datos*
+## Proyectos académicos
+
+### 1. Diagnóstico y evaluación financiera de Grupo Bimbo
+
+Análisis de los estados financieros de Grupo Bimbo durante el periodo 2022–2025, mediante indicadores de liquidez, endeudamiento, rentabilidad y análisis de flujos de efectivo.
+
+[Consultar proyecto](https://github.com/AmairanyArenas/diagnostico-financiero-grupo-bimbo)
+
+### 2. Presupuesto maestro y proyección de flujos de efectivo
+
+Elaboración de un presupuesto maestro y proyección financiera de Grupo Bimbo para el periodo 2027–2029, incluyendo presupuestos operativos, de efectivo y análisis de escenarios.
+
+[Consultar proyecto](https://github.com/AmairanyArenas/presupuestos-proyecciones-grupo-bimbo)
+
+### 3. Evaluación financiera de un proyecto de inversión
+
+Evaluación de una inversión hipotética en modernización de equipo de producción para Grupo Bimbo, mediante el cálculo del Valor Actual Neto (VAN), la Tasa Interna de Retorno (TIR), el periodo de recuperación y el análisis de sensibilidad.
+
+[Consultar proyecto](https://github.com/AmairanyArenas/evaluacion-proyectos-inversion-grupo-bimbo)
+
+## Objetivo profesional
+
+Desarrollar habilidades en análisis actuarial, ciencia de datos y evaluación financiera para contribuir a la toma de decisiones, la planeación y la administración de riesgos.
+
+---
+
+*Este perfil reúne proyectos académicos desarrollados como parte de mi formación universitaria.*
